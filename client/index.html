@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Games</h1>
+
+  <form id="game-form">
+    <input type="text" id="search" placeholder="Search games" autocomplete="off">
+    <ul id="suggestions"></ul>
+    <select id="sort">
+      <option value="">Sort</option>
+      <option value="asc">Ascending</option>
+      <option value="desc">Descending</option>
+    </select>
+  </form>
+
+  <div id="games"></div>
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>

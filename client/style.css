@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&family=Inter:wght@400;500&display=swap");
+
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #111318;
+  color: #c8d0d8;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Press Start 2P", monospace;
+  font-size: 1.8rem;
+  margin-bottom: 2.5rem;
+  color: #4ade80;
+  text-shadow: 0 0 12px rgba(74, 222, 128, 0.4);
+  letter-spacing: 0.05em;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  position: relative;
+  align-items: flex-start;
+}
+
+input,
+select {
+  padding: 0.75rem 1.25rem;
+  border: 1px solid #2a4a3a;
+  border-radius: 4px;
+  background: #161b22;
+  color: #4ade80;
+  font-size: 0.75rem;
+  font-family: "Press Start 2P", monospace;
+  outline: none;
+  transition: 0.2s;
+}
+
+input {
+  width: 260px;
+}
+
+input::placeholder {
+  color: #2a4a3a;
+}
+
+input:focus,
+select:focus {
+  border-color: #4ade80;
+  box-shadow: none;
+}
+
+select option {
+  background: #161b22;
+  color: #4ade80;
+}
+
+/* Games */
+#games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.game {
+  background: #161b22;
+  border: 1px solid #2a4a3a;
+  border-radius: 4px;
+  padding: 1.5rem;
+  transition: 0.25s ease;
+  position: relative;
+  box-shadow: 3px 3px 0px #2a4a3a;
+}
+
+.game::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(to right, #4ade80, #a78bfa);
+  opacity: 0.6;
+}
+
+.game:hover {
+  transform: translate(-2px, -2px);
+  border-color: #4ade80;
+  box-shadow: 4px 4px 0px #2a4a3a;
+}
+
+.game h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.8rem;
+  color: #4ade80;
+  line-height: 1.6;
+}
+
+.game p {
+  margin: 0.4rem 0;
+  color: #7a8a94;
+  font-family: "Rajdhani", sans-serif;
+  font-size: 1rem;
+}
+
+.game p:last-child {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #a78bfa;
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.6rem;
+}
+
+/* Posts */
+#posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.75rem;
+  margin-top: 1rem;
+}
+
+/* Comments */
+.comments-section {
+  margin-top: 1.25rem;
+  border-top: 1px solid #1e2d24;
+  padding-top: 1rem;
+}
+
+.comments-section h3 {
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.55rem;
+  color: #4ade80;
+  opacity: 0.7;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.comment {
+  background: #0d1117;
+  border: 1px solid #1e2d24;
+  border-left: 2px solid #4ade80;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.comment p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+  color: #7a8a94 !important;
+  font-family: "Rajdhani", sans-serif;
+}
+
+.comment-author {
+  color: #a78bfa !important;
+  font-size: 0.6rem !important;
+  font-family: "Press Start 2P", monospace !important;
+}
+
+.no-comments {
+  color: #4ade80 !important;
+  opacity: 0.5;
+  font-size: 0.65rem;
+  font-family: "Press Start 2P", monospace;
+}
+
+/* Suggestions */
+#suggestions {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+  position: absolute;
+  top: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #161b22;
+  border: 1px solid #2a4a3a;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 600px;
+  z-index: 10;
+}
+
+#suggestions li {
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: #4ade80;
+  font-family: "Press Start 2P", monospace;
+}
+
+#suggestions li:hover {
+  background: #1e2d24;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  input {
+    width: 200px;
+  }
+
+  select {
+    margin-top: 1rem;
+  }
+
+  #suggestions {
+    width: 230px;
+    left: 40px;
+    transform: none;
+  }
+}
